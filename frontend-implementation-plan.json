@@ -1,0 +1,25 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Fix contact section text color visibility",
+  "requirements": [
+    {
+      "id": "REQ-12",
+      "summary": "Update text colors in Section 5 contact footer to ensure all contact details are clearly visible against the dark background, using high-contrast colors: bold gold for the name, cream/white for phone and email, and light cream/soft white for supporting labels",
+      "acceptanceCriteria": [
+        "All text in the Section 5 contact footer block is clearly readable against its background at normal screen zoom",
+        "The name 'Olyva B. Nwebedu' renders in bold gold (#C9A84C)",
+        "Phone numbers and email address render in cream (#FAF6EF) or white, fully legible against the dark background",
+        "Supporting labels ('Relationship Hub', 'Neat Edifice Limited') render in a light cream or soft white tone, not matching the background color",
+        "No contact text element is invisible or barely distinguishable from the background"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/SpeakerCard.tsx",
+          "operation": "modify",
+          "description": "Update the text color classes for all contact detail elements in Section 5 (the footer contact block). Change the name 'Olyva B. Nwebedu' to use text-gold (bold gold #C9A84C) with font-bold. Change phone numbers and email address to use text-cream (#FAF6EF) or text-white for maximum contrast. Change supporting labels 'Relationship Hub' and 'Neat Edifice Limited' to use text-cream or a soft white tone (e.g., text-cream/90). Ensure all text elements are distinguishable from the deep navy or wine background by applying these high-contrast color utilities. Do not modify the contact information content itself or the background color of Section 5."
+        }
+      ]
+    }
+  ]
+}

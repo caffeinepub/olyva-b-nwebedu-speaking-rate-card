@@ -1,0 +1,6 @@
+{
+  "frontend/src/App.tsx": "Main app shell that renders the SpeakerCard centered on a cream page background, with a print-triggering Export/Download button and a branded footer — both hidden in print output.",
+  "frontend/src/components/SpeakerCard.tsx": "Full one-page premium speaking rate card for Olyva B. Nwebedu with five sections — Section 5 contact footer now uses full `text-brand-cream` (no opacity reduction) for phone numbers and email, full `text-brand-gold` with `font-semibold` for the \"Relationship Hub\" label, `text-brand-cream/80` with `font-semibold` for \"Neat Edifice Limited\", and bold gold for the name, ensuring all contact details are clearly readable against the dark navy background.",
+  "frontend/src/index.css": "Global styles importing Playfair Display and Inter from Google Fonts, defining OKLCH brand color tokens (navy, wine, gold, cream), mapping shadcn semantic tokens, and adding print media query rules to hide UI chrome and optimize card output.",
+  "frontend/tailwind.config.js": "Extended Tailwind config adding brand color tokens (brand-navy, brand-wine, brand-gold, brand-cream, page-bg), custom font families (Playfair Display serif, Inter sans), and card box-shadow alongside all existing shadcn token mappings."
+}

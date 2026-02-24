@@ -1,0 +1,23 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-in-speakercard-tsx-update-the-text-color-of-all-contact-detail-elements-in-section-5-the-footer-contact-block-including-the-name-olyva-b-nwebedu-phone-numbers-email-address-relationship-hub-wordmark-and-neat-edifice-limited-label-so-they-are-clearly-visible-against-the-deep-navy-or-wine-background-use-high-contrast-colors-the-name-should-remain-bold-gold-c9a84c-phone-and-email-text-should-be-cream-faf6ef-or-white-and-supporting-labels-should-be-light-cream-or-soft-white-ensure-none-of-the-text-blends-into-the-background",
+      "featureTitle": "In SpeakerCard.tsx, update the text color of all contact detail elements in Section 5 (the footer contact block) — including the name 'Olyva B. Nwebedu', phone numbers, email address, 'Relationship Hub' wordmark, and 'Neat Edifice Limited' label — so they are clearly visible against the deep navy or wine background. Use high-contrast colors: the name should remain bold gold (#C9A84C), phone and email text should be cream (#FAF6EF) or white, and supporting labels should be light cream or soft white. Ensure none of the text blends into the background.",
+      "files": [
+        "frontend/src/components/SpeakerCard.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-12"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

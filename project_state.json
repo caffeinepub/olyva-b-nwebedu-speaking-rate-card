@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 7,
+  "summary": "Premium personal speaking rate card design for Olyva B. Nwebedu, Relationship Coach | Speaker | Author, founder of Relationship Hub (RH) under Neat Edifice Limited. One-page elegant design with deep navy, wine, gold, and cream color palette featuring bio, engagement pricing, booking terms, and contact details.",
+  "architectural_notes": [
+    "Design uses deep navy, wine, gold accents, soft cream background with modern serif for name and clean sans-serif for body",
+    "Layout is one-page, suitable for PNG/PDF/Instagram export and WhatsApp/email sharing"
+  ],
+  "known_issues": [
+    "Images not displaying on the site; photos need to be properly referenced and rendered",
+    "Contact section text color blends with background, making it invisible; needs higher contrast color"
+  ],
+  "isFixRequest": true,
+  "existing_features": [
+    {
+      "id": "feature-build-a-single-page-speaking-rate-card-web-app-rendered-as-a-visually-balanced-print-ready-card-layout-1080-1350px-aspect-ratio-suitable-for-instagram-whatsapp-sharing-and-email-the-overall-visual-theme-must-use-deep-navy-0d1b2a-wine-burgundy-6b2737-gold-accents-c9a84c-and-a-soft-cream-background-faf6ef-use-a-modern-serif-font-e-g-playfair-display-for-the-name-and-section-headings-and-a-clean-sans-serif-e-g-inter-or-dm-sans-for-body-text-apply-subtle-gold-or-wine-horizontal-accent-lines-between-sections-the-layout-must-feel-masculine-classy-bold-but-minimal",
+      "title": "Build a single-page speaking rate card web app rendered as a visually balanced, print-ready card layout (1080×1350px aspect ratio, suitable for Instagram, WhatsApp sharing, and email). The overall visual theme must use deep navy (#0D1B2A), wine/burgundy (#6B2737), gold accents (#C9A84C), and a soft cream background (#FAF6EF). Use a modern serif font (e.g., Playfair Display) for the name and section headings, and a clean sans-serif (e.g., Inter or DM Sans) for body text. Apply subtle gold or wine horizontal accent lines between sections. The layout must feel masculine, classy, bold but minimal.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-section-1-header-display-the-primary-professional-photo-screenshot-20260219-170801-1-jpg-man-in-rust-orange-suit-with-arms-crossed-prominently-at-the-top-or-left-side-well-cropped-in-a-portrait-frame-with-a-subtle-gold-border-or-shadow-beside-or-below-the-photo-display-the-name-olyva-b-nwebedu-in-large-bold-serif-font-the-title-line-relationship-coach-speaker-author-in-gold-colored-sans-serif-and-the-rh-monogram-logo-generated-asset-rh-logo-dim-120x120-png-placed-cleanly-in-the-header-area-include-a-subtle-horizontal-gold-accent-line-beneath-the-header-block-display-the-tagline-building-strong-foundations-emotional-safety-trust-and-intentional-choices-in-small-italic-cream-or-wine-colored-text",
+      "title": "Implement SECTION 1 – Header: Display the primary professional photo (Screenshot_20260219-170801_1.jpg – man in rust/orange suit with arms crossed) prominently at the top or left side, well-cropped in a portrait frame with a subtle gold border or shadow. Beside or below the photo, display: the name 'Olyva B. Nwebedu' in large bold serif font; the title line 'Relationship Coach | Speaker | Author' in gold-colored sans-serif; and the RH monogram logo (generated asset rh-logo.dim_120x120.png) placed cleanly in the header area. Include a subtle horizontal gold accent line beneath the header block. Display the tagline 'Building strong foundations, emotional safety, trust and intentional choices.' in small italic cream or wine-colored text.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-section-2-about-profile-display-a-short-bio-section-with-a-wine-colored-section-label-about-render-the-following-bio-text-in-clean-sans-serif-body-font-on-the-cream-background-olyva-b-nwebedu-is-a-relationship-coach-speaker-and-author-passionate-about-helping-individuals-and-couples-build-healthy-intentional-and-emotionally-safe-relationships-he-is-the-founder-of-relationship-hub-rh-and-the-convener-of-my-marriage-must-work-conference-through-practical-teaching-and-real-life-insights-he-empowers-people-to-build-strong-foundations-that-last-include-a-secondary-photo-screenshot-20260224-145701-jpg-man-in-green-suit-as-a-small-accent-image-or-floating-portrait-element-within-or-beside-this-section",
+      "title": "Implement SECTION 2 – About Profile: Display a short bio section with a wine-colored section label 'About'. Render the following bio text in clean sans-serif body font on the cream background: 'Olyva B. Nwebedu is a relationship coach, speaker, and author passionate about helping individuals and couples build healthy, intentional, and emotionally safe relationships. He is the founder of Relationship Hub (RH) and the convener of My Marriage Must Work Conference. Through practical teaching and real-life insights, he empowers people to build strong foundations that last.' Include a secondary photo (Screenshot_20260224-145701.jpg – man in green suit) as a small accent image or floating portrait element within or beside this section.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-section-3-engagement-categories-honorarium-display-three-pricing-cards-or-structured-boxes-in-a-grid-or-column-layout-each-with-a-gold-or-wine-border-each-card-must-contain-category-name-bold-navy-or-wine-price-in-large-bold-gold-font-and-duration-in-smaller-cream-grey-text-cards-1-universities-tertiary-institutions-150-000-duration-45-60-minutes-2-churches-faith-based-organizations-300-000-duration-60-90-minutes-3-corporate-organizations-500-000-duration-60-90-minutes-pricing-figures-must-stand-out-clearly-as-the-visual-focal-point-of-each-card",
+      "title": "Implement SECTION 3 – Engagement Categories & Honorarium: Display three pricing cards or structured boxes in a grid or column layout, each with a gold or wine border. Each card must contain: category name (bold, navy or wine), price in large bold gold font, and duration in smaller cream/grey text. Cards: (1) 'Universities & Tertiary Institutions' – ₦150,000 – Duration: 45–60 minutes; (2) 'Churches & Faith-Based Organizations' – ₦300,000 – Duration: 60–90 minutes; (3) 'Corporate Organizations' – ₦500,000 – Duration: 60–90 minutes. Pricing figures must stand out clearly as the visual focal point of each card.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-section-4-booking-terms-display-a-compact-terms-block-with-a-wine-or-gold-section-label-booking-terms-render-the-following-three-bullet-points-in-small-sans-serif-body-text-1-honorarium-covers-speaking-engagement-only-2-logistics-and-travel-if-outside-location-are-discussed-separately-3-a-50-booking-confirmation-fee-is-required-use-a-subtle-left-wine-colored-border-or-bullet-icons-in-gold-to-style-the-list",
+      "title": "Implement SECTION 4 – Booking Terms: Display a compact terms block with a wine or gold section label 'Booking Terms'. Render the following three bullet points in small sans-serif body text: (1) 'Honorarium covers speaking engagement only.' (2) 'Logistics and travel (if outside location) are discussed separately.' (3) 'A 50% booking confirmation fee is required.' Use a subtle left wine-colored border or bullet icons in gold to style the list.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-section-5-contact-details-display-a-footer-style-contact-block-with-a-deep-navy-or-wine-background-strip-show-name-olyva-b-nwebedu-in-bold-gold-phone-numbers-07085408939-09159650164-with-a-phone-icon-email-neatedificelimited-gmail-com-with-an-email-icon-include-a-small-rh-monogram-or-relationship-hub-wordmark-and-neat-edifice-limited-in-small-cream-text-add-a-final-gold-accent-line-at-the-very-bottom-of-the-card",
+      "title": "Implement SECTION 5 – Contact Details: Display a footer-style contact block with a deep navy or wine background strip. Show: name 'Olyva B. Nwebedu' in bold gold; phone numbers '07085408939 | 09159650164' with a phone icon; email 'neatedificelimited@gmail.com' with an email icon. Include a small RH monogram or 'Relationship Hub' wordmark and 'Neat Edifice Limited' in small cream text. Add a final gold accent line at the very bottom of the card.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-an-export-download-button-or-toolbar-above-or-below-the-card-that-triggers-a-browser-print-dialog-window-print-styled-to-print-only-the-card-element-enabling-png-pdf-export-via-the-browser-s-save-as-pdf-functionality-the-button-must-not-appear-on-the-printed-exported-output",
+      "title": "Add an 'Export / Download' button (or toolbar) above or below the card that triggers a browser print dialog (window.print()) styled to print only the card element, enabling PNG/PDF export via the browser's Save as PDF functionality. The button must not appear on the printed/exported output.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-use-the-uploaded-photos-as-static-assets-placed-in-frontend-public-assets-uploads-with-these-exact-filenames-screenshot-20260224-145701-jpg-green-suit-photo-screenshot-20260219-170801-1-jpg-rust-orange-suit-photo-fb-img-1769951865423-jpg-speaking-at-podium-the-primary-header-photo-must-be-screenshot-20260219-170801-1-jpg-the-secondary-accent-photo-must-be-screenshot-20260224-145701-jpg-the-speaking-at-podium-photo-fb-img-1769951865423-jpg-may-be-used-as-a-small-decorative-element-or-background-texture-hint-in-the-engagement-section",
+      "title": "Use the uploaded photos as static assets placed in frontend/public/assets/uploads/ with these exact filenames: Screenshot_20260224-145701.jpg (green suit photo), Screenshot_20260219-170801_1.jpg (rust/orange suit photo), FB_IMG_1769951865423.jpg (speaking at podium). The primary header photo must be Screenshot_20260219-170801_1.jpg. The secondary accent photo must be Screenshot_20260224-145701.jpg. The speaking-at-podium photo (FB_IMG_1769951865423.jpg) may be used as a small decorative element or background texture hint in the engagement section.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-the-generated-rh-monogram-logo-rh-logo-dim-120x120-png-from-frontend-public-assets-generated-in-the-header-and-footer-sections-render-the-decorative-gold-divider-bar-gold-divider-dim-800x4-png-as-horizontal-accent-lines-between-sections",
+      "title": "Render the generated RH monogram logo (rh-logo.dim_120x120.png) from frontend/public/assets/generated/ in the header and footer sections. Render the decorative gold divider bar (gold-divider.dim_800x4.png) as horizontal accent lines between sections.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-copy-and-serve-the-three-uploaded-photos-as-static-assets-at-these-exact-paths-frontend-public-assets-uploads-screenshot-20260219-170801-1-jpg-rust-orange-suit-primary-header-photo-frontend-public-assets-uploads-screenshot-20260224-145701-jpg-green-suit-secondary-accent-photo-and-frontend-public-assets-uploads-fb-img-1769951865423-jpg-speaking-at-podium-ensure-the-speakercard-component-references-these-paths-correctly-using-relative-public-urls-e-g-assets-uploads-screenshot-20260219-170801-1-jpg-so-all-three-images-render-visibly-in-the-browser",
+      "title": "Copy and serve the three uploaded photos as static assets at these exact paths: frontend/public/assets/uploads/Screenshot_20260219-170801_1.jpg (rust/orange suit – primary header photo), frontend/public/assets/uploads/Screenshot_20260224-145701.jpg (green suit – secondary accent photo), and frontend/public/assets/uploads/FB_IMG_1769951865423.jpg (speaking at podium). Ensure the SpeakerCard component references these paths correctly using relative public URLs (e.g. /assets/uploads/Screenshot_20260219-170801_1.jpg) so all three images render visibly in the browser.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-contact-details-in-the-section-5-footer-block-of-speakercard-tsx-to-display-the-correct-information-phone-numbers-09159650164-07085408939-and-email-olyvanwebedu-gmail-com-remove-any-reference-to-neatedificelimited-gmail-com-from-the-contact-section",
+      "title": "Update the contact details in the Section 5 footer block of SpeakerCard.tsx to display the correct information: phone numbers '09159650164 | 07085408939' and email 'olyvanwebedu@gmail.com'. Remove any reference to 'neatedificelimited@gmail.com' from the contact section.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-in-speakercard-tsx-update-the-text-color-of-all-contact-detail-elements-in-section-5-the-footer-contact-block-including-the-name-olyva-b-nwebedu-phone-numbers-email-address-relationship-hub-wordmark-and-neat-edifice-limited-label-so-they-are-clearly-visible-against-the-deep-navy-or-wine-background-use-high-contrast-colors-the-name-should-remain-bold-gold-c9a84c-phone-and-email-text-should-be-cream-faf6ef-or-white-and-supporting-labels-should-be-light-cream-or-soft-white-ensure-none-of-the-text-blends-into-the-background",
+      "title": "In SpeakerCard.tsx, update the text color of all contact detail elements in Section 5 (the footer contact block) — including the name 'Olyva B. Nwebedu', phone numbers, email address, 'Relationship Hub' wordmark, and 'Neat Edifice Limited' label — so they are clearly visible against the deep navy or wine background. Use high-contrast colors: the name should remain bold gold (#C9A84C), phone and email text should be cream (#FAF6EF) or white, and supporting labels should be light cream or soft white. Ensure none of the text blends into the background.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Speaking rate card with header (name, title, RH branding), bio section, engagement pricing (Universities ₦150k, Churches ₦300k, Corporate ₦500k), booking terms, and contact details",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Fix contact section text color so it is visible against the background (currently blends in)",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Olyva B. Nwebedu Speaking Rate Card",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

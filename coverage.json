@@ -1,0 +1,37 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-24T18:22:54.075Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 1,
+    "implemented": 1,
+    "items": [
+      {
+        "id": "REQ-12",
+        "summary": "In SpeakerCard.tsx, update the text color of all contact detail elements in Section 5 (the footer contact block) — including the name 'Olyva B. Nwebedu', phone numbers, email address, 'Relationship Hub' wordmark, and 'Neat Edifice Limited' label — so they are clearly visible against the deep navy or wine background. Use high-contrast colors: the name should remain bold gold (#C9A84C), phone and email text should be cream (#FAF6EF) or white, and supporting labels should be light cream or soft white. Ensure none of the text blends into the background.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/SpeakerCard.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/SpeakerCard.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/components/SpeakerCard.tsx",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "kind": "build_request",
+  "title": "Fix contact section text color visibility",
+  "projectName": "Olyva Rate Card",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-12",
+      "text": "In SpeakerCard.tsx, update the text color of all contact detail elements in Section 5 (the footer contact block) — including the name 'Olyva B. Nwebedu', phone numbers, email address, 'Relationship Hub' wordmark, and 'Neat Edifice Limited' label — so they are clearly visible against the deep navy or wine background. Use high-contrast colors: the name should remain bold gold (#C9A84C), phone and email text should be cream (#FAF6EF) or white, and supporting labels should be light cream or soft white. Ensure none of the text blends into the background.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Contacts have been updated but not visible because of the color used is same with background color. Please change the write up color to make it more visible"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All text in the Section 5 contact footer block is clearly readable against its background at normal screen zoom",
+        "The name 'Olyva B. Nwebedu' renders in bold gold (#C9A84C)",
+        "Phone numbers and email address render in cream (#FAF6EF) or white, fully legible against the dark background",
+        "Supporting labels ('Relationship Hub', 'Neat Edifice Limited') render in a light cream or soft white tone, not matching the background color",
+        "No contact text element is invisible or barely distinguishable from the background"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not change the contact details themselves (phone numbers and email must remain as last updated)",
+    "Do not alter the background color of the Section 5 footer block",
+    "Do not modify any files under frontend/src/hooks/ or frontend/src/components/ui/"
+  ],
+  "nonGoals": [
+    "Redesigning any section other than the Section 5 contact footer",
+    "Changing the overall card color palette or brand colors",
+    "Updating or adding new contact information"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "backend/main.mo": "Empty Motoko actor serving as the backend canister placeholder with no implemented methods.",
+  "feature_evidence.json": "Feature evidence report documenting a high-confidence requirement (REQ-12) to update text colors in SpeakerCard.tsx Section 5 footer for high contrast against dark backgrounds.",
+  "frontend-file-summaries.txt": "JSON-formatted summaries of the four main frontend source files describing their roles in the speaker rate card application.",
+  "frontend/index.css": "Base Tailwind CSS file defining shadcn OKLCH design tokens for light and dark modes with default border and background body styles.",
+  "frontend/index.html": "HTML entry point titled 'Olyva B. Nwebedu Speaking Rate Card' that mounts the React app via a root div and module script.",
+  "frontend/src/App.tsx": "Root app component rendering SpeakerCard on a cream background with a print-triggering Export/Download button and a branded footer, both hidden during printing.",
+  "frontend/src/components/SpeakerCard.tsx": "Full one-page premium speaking rate card component for Olyva B. Nwebedu with five sections including a header, engagement tiers, booking terms, photo gallery, and a contact footer with high-contrast gold/cream text on a dark navy background.",
+  "frontend/src/hooks/useActor.ts": "Custom React hook that creates and caches an ICP backend actor using React Query, supporting both anonymous and authenticated (Internet Identity) usage and invalidating dependent queries when the actor changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Custom React hook and context provider for Internet Identity authentication, exposing login/logout functions, identity state, and login status derived from the DFINITY AuthClient.",
+  "frontend/src/index.css": "Global stylesheet importing Playfair Display and Inter fonts, defining OKLCH brand color tokens, mapping shadcn semantic tokens, and adding print media query rules to hide UI chrome and optimize card output.",
+  "frontend/src/main.tsx": "React app entry point that wraps the App component with QueryClientProvider and InternetIdentityProvider before mounting to the DOM.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration defining a custom theme with brand colors (navy, wine, gold, cream), shadcn UI tokens, serif/sans font families, border radii, box shadows, accordion keyframes, and plugins for typography, container queries, and animations.",
+  "project_state.json": "Project state tracker (version 7) describing a premium one-page speaking rate card for Olyva B. Nwebedu, listing architectural notes, known issues (broken images, low-contrast contact text), and existing implemented features with their requirement IDs."
+}
